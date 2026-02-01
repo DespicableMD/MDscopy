@@ -1,0 +1,17 @@
+﻿# Python
+backend/.venv/
+backend/__pycache__/
+backend/database.db
+backend/storage/
+
+# Flutter
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.packages
+frontend/.gradle/
+
+# Misc
+*.zip
+*.exe
+*.log

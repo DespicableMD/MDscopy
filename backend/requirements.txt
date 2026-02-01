@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn[standard]
+sqlmodel
+aiofiles
+python-multipart
+pillow
+opencv-python-headless
+numpy
+python-dotenv

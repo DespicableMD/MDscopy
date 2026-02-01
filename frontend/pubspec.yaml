@@ -1,0 +1,20 @@
+﻿name: nevus_measure
+description: Simple cross-platform Flutter client for nevus measurement
+version: 0.1.0
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  file_picker: ^5.2.5
+  provider: ^6.0.5
+  image: ^4.0.17
+  path_provider: ^2.0.14
+  flutter_colorpicker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
